@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vissera Holdings, LLC — Digital Media &amp; Creator Brand Partnerships</title>
+  <meta name="description" content="Vissera Holdings, LLC works with creators to enhance brand awareness and trust using modern digital media technology." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://visseraholdings.com/" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f8fa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+      --accent-dark: #1e40af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.96);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); text-decoration: none; }
+
+    .hero {
+      padding: 88px 0 72px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      max-width: 760px;
+      margin-bottom: 20px;
+    }
+    .lead {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 32px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: #fff;
+    }
+    .btn-primary:hover { background: #1e293b; text-decoration: none; }
+    .btn-secondary {
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: #cbd5e1; text-decoration: none; }
+
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .section-intro {
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 32px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 24px;
+    }
+    .contact-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--subtle);
+      margin-bottom: 6px;
+    }
+    .contact-value {
+      font-size: 15px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--subtle);
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+    .footer-links a { color: var(--subtle); }
+    .footer-links a:hover { color: var(--ink); }
+
+    @media (max-width: 600px) {
+      .hero { padding: 56px 0 48px; }
+      section { padding: 48px 0; }
+      .nav-links { gap: 14px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">
+        <span class="brand-mark">V</span>
+        <span>Vissera Holdings, LLC</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">What We Do</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Creator Media &amp; Brand Technology</span>
+        <h1>Working with creators to enhance brand awareness and trust.</h1>
+        <p class="lead">
+          Vissera Holdings, LLC is a Wyoming-registered digital media holding company partnering with creators to build durable brand awareness, audience trust, and scalable publishing operations using the latest cutting-edge technology.
+        </p>
+        <div class="cta-row">
+          <a href="mailto:agad@visseraholdings.com" class="btn btn-primary">Contact Us</a>
+          <a href="#services" class="btn btn-secondary">Our Capabilities</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>What We Do</h2>
+        <p class="section-intro">
+          We support creator-led digital properties with modern production workflows, audience growth strategy, and brand infrastructure.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <h3>Brand Awareness &amp; Positioning</h3>
+            <p>Helping creators develop consistent visual identity, messaging, and cross-platform presence that audiences recognize and trust.</p>
+          </div>
+          <div class="card">
+            <h3>Modern Production Technology</h3>
+            <p>Applying the latest creative and workflow technology to streamline digital content production, testing, and multi-channel publishing.</p>
+          </div>
+          <div class="card">
+            <h3>Audience &amp; Channel Operations</h3>
+            <p>Managing analytics, scheduling, and creator operations so talent and brand teams can focus on high-impact creative work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About Vissera Holdings, LLC</h2>
+        <p class="section-intro" style="margin-bottom: 0;">
+          Vissera Holdings, LLC operates digital media and creator partnership initiatives out of Sheridan, Wyoming. We work directly with creators and digital brands to improve content quality, strengthen audience trust, and adopt modern production tools responsibly. All official company correspondence is conducted via our verified domain, <strong>visseraholdings.com</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Business &amp; Contact Information</h2>
+        <p class="section-intro">
+          For partnership inquiries, media requests, or administrative correspondence, please reach out directly by email.
+        </p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-label">Legal Entity</div>
+            <div class="contact-value">Vissera Holdings, LLC</div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:agad@visseraholdings.com">agad@visseraholdings.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-label">Registered Address</div>
+            <div class="contact-value">30 N Gould St Ste N<br />Sheridan, WY 82801</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Vissera Holdings, LLC. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+        <a href="mailto:agad@visseraholdings.com">agad@visseraholdings.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
